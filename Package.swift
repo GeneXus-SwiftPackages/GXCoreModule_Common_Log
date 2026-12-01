@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_Common_LogWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_Common_LogWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_Common_Log",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_Common_Log-5.0.0.xcframework.zip",
-			checksum: "ff9089e7e2aa16240495cb3f1cd8ebae4b3e2f23908d51b29bb85290b2933c94"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_Common_Log-5.0.4.xcframework.zip",
+			checksum: "774f30c83c4d5f116f1266f27c690f75471feaf26af07116423aa095b8a04d15"
 		)
 	]
 )
